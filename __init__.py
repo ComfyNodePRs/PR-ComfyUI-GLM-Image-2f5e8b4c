@@ -1,0 +1,4 @@
+"""ComfyUI-GLM-Image: Native ComfyUI custom nodes for SUSSYEATING/GLM-Image-ConvRot (INT8, INT6, INT4 & BF16)."""
+from .nodes import NODE_CLASS_MAPPINGS, NODE_DISPLAY_NAME_MAPPINGS
+
+__all__ = ["NODE_CLASS_MAPPINGS", "NODE_DISPLAY_NAME_MAPPINGS"]

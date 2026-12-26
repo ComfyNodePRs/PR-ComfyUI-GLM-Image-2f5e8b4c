@@ -1,0 +1,9 @@
+comfy-kitchen>=0.2.41
+diffusers>=0.38.0
+transformers>=5.0.0
+safetensors>=0.4.3
+accelerate>=0.34.0
+huggingface-hub>=0.25.0
+sentencepiece
+Pillow
+numpy

@@ -1,0 +1,7 @@
+ComfyUI-GLM-Image
+Copyright (c) SUSSYEATING
+
+Designed for use with:
+- zai-org/GLM-Image (MIT License, https://huggingface.co/zai-org/GLM-Image)
+- SUSSYEATING/GLM-Image-ConvRot (MIT License, https://huggingface.co/SUSSYEATING/GLM-Image-ConvRot)
+- comfy-kitchen (https://github.com/Comfy-Org/comfy-kitchen)
